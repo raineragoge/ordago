@@ -44,6 +44,8 @@ Cada ejecución crea su propia carpeta en repeticion/. El entrenamiento guarda t
 
 Contamos repeticiones y omitimos el orden y los palos. Basta con equivocarse en una carta para perder la mano completa. Estas fotos se usaron durante el desarrollo. Queda pendiente evaluar en una sesión independiente.
 
+En [E39](docs/E39_fotos_extra.csv) acertamos las cuatro cartas en solo 2 de 91 fotos (2,20 %). En la primera, un cuatro se convirtió en un segundo cinco y nos dio una pareja que no teníamos. Usamos otra serie de fotos, así que ese porcentaje no es directamente comparable con los de la tabla. Lo contamos en la [página 7 del informe](docs/Ordago_Informe.pdf#page=7).
+
 ## Recuperar todos los datos y abrir MLflow
 
 ~~~sh
