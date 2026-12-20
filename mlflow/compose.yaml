@@ -1,0 +1,9 @@
+services:
+  mlflow:
+    build: .
+    ports:
+      - "127.0.0.1:5001:5000"
+    volumes:
+      - ./datos_mlflow:/data
+    environment:
+      MLFLOW_SERVER_ALLOWED_HOSTS: "localhost,localhost:5000,localhost:5001,127.0.0.1,127.0.0.1:5000,127.0.0.1:5001"

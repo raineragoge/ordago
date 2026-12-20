@@ -1,0 +1,162 @@
+[
+  {
+    "imagen": "bus.jpg",
+    "umbral": 0.25,
+    "clase": "bus",
+    "confianza": 0.8806,
+    "x1": 0.0,
+    "y1": 230.4814,
+    "x2": 803.1959,
+    "y2": 750.6969
+  },
+  {
+    "imagen": "bus.jpg",
+    "umbral": 0.25,
+    "clase": "person",
+    "confianza": 0.872,
+    "x1": 48.6143,
+    "y1": 397.6982,
+    "x2": 240.337,
+    "y2": 902.4067
+  },
+  {
+    "imagen": "bus.jpg",
+    "umbral": 0.25,
+    "clase": "person",
+    "confianza": 0.8608,
+    "x1": 222.9416,
+    "y1": 404.8176,
+    "x2": 345.4665,
+    "y2": 861.0154
+  },
+  {
+    "imagen": "bus.jpg",
+    "umbral": 0.25,
+    "clase": "person",
+    "confianza": 0.8462,
+    "x1": 669.6431,
+    "y1": 394.4845,
+    "x2": 809.8669,
+    "y2": 879.4365
+  },
+  {
+    "imagen": "bus.jpg",
+    "umbral": 0.25,
+    "clase": "person",
+    "confianza": 0.6562,
+    "x1": 0.2079,
+    "y1": 552.9568,
+    "x2": 59.7275,
+    "y2": 871.2654
+  },
+  {
+    "imagen": "bus.jpg",
+    "umbral": 0.5,
+    "clase": "bus",
+    "confianza": 0.8806,
+    "x1": 0.0,
+    "y1": 230.4814,
+    "x2": 803.1959,
+    "y2": 750.6969
+  },
+  {
+    "imagen": "bus.jpg",
+    "umbral": 0.5,
+    "clase": "person",
+    "confianza": 0.872,
+    "x1": 48.6143,
+    "y1": 397.6982,
+    "x2": 240.337,
+    "y2": 902.4067
+  },
+  {
+    "imagen": "bus.jpg",
+    "umbral": 0.5,
+    "clase": "person",
+    "confianza": 0.8608,
+    "x1": 222.9416,
+    "y1": 404.8176,
+    "x2": 345.4665,
+    "y2": 861.0154
+  },
+  {
+    "imagen": "bus.jpg",
+    "umbral": 0.5,
+    "clase": "person",
+    "confianza": 0.8462,
+    "x1": 669.6431,
+    "y1": 394.4845,
+    "x2": 809.8669,
+    "y2": 879.4365
+  },
+  {
+    "imagen": "bus.jpg",
+    "umbral": 0.5,
+    "clase": "person",
+    "confianza": 0.6562,
+    "x1": 0.2079,
+    "y1": 552.9568,
+    "x2": 59.7275,
+    "y2": 871.2654
+  },
+  {
+    "imagen": "mano_facil.jpg",
+    "umbral": 0.25,
+    "clase": "person",
+    "confianza": 0.4778,
+    "x1": 289.1212,
+    "y1": 1226.5031,
+    "x2": 774.8969,
+    "y2": 2364.1682
+  },
+  {
+    "imagen": "mano_facil.jpg",
+    "umbral": 0.5,
+    "clase": "SIN_DETECCIONES",
+    "confianza": null,
+    "x1": null,
+    "y1": null,
+    "x2": null,
+    "y2": null
+  },
+  {
+    "imagen": "mano_dificil.jpg",
+    "umbral": 0.25,
+    "clase": "SIN_DETECCIONES",
+    "confianza": null,
+    "x1": null,
+    "y1": null,
+    "x2": null,
+    "y2": null
+  },
+  {
+    "imagen": "mano_dificil.jpg",
+    "umbral": 0.5,
+    "clase": "SIN_DETECCIONES",
+    "confianza": null,
+    "x1": null,
+    "y1": null,
+    "x2": null,
+    "y2": null
+  },
+  {
+    "imagen": "vacia.jpg",
+    "umbral": 0.25,
+    "clase": "SIN_DETECCIONES",
+    "confianza": null,
+    "x1": null,
+    "y1": null,
+    "x2": null,
+    "y2": null
+  },
+  {
+    "imagen": "vacia.jpg",
+    "umbral": 0.5,
+    "clase": "SIN_DETECCIONES",
+    "confianza": null,
+    "x1": null,
+    "y1": null,
+    "x2": null,
+    "y2": null
+  }
+]

@@ -1,0 +1,17 @@
+imagen,umbral,clase,confianza,x1,y1,x2,y2
+bus.jpg,0.25,bus,0.8806,0.0,230.4814,803.1959,750.6969
+bus.jpg,0.25,person,0.872,48.6143,397.6982,240.337,902.4067
+bus.jpg,0.25,person,0.8608,222.9416,404.8176,345.4665,861.0154
+bus.jpg,0.25,person,0.8462,669.6431,394.4845,809.8669,879.4365
+bus.jpg,0.25,person,0.6562,0.2079,552.9568,59.7275,871.2654
+bus.jpg,0.5,bus,0.8806,0.0,230.4814,803.1959,750.6969
+bus.jpg,0.5,person,0.872,48.6143,397.6982,240.337,902.4067
+bus.jpg,0.5,person,0.8608,222.9416,404.8176,345.4665,861.0154
+bus.jpg,0.5,person,0.8462,669.6431,394.4845,809.8669,879.4365
+bus.jpg,0.5,person,0.6562,0.2079,552.9568,59.7275,871.2654
+mano_facil.jpg,0.25,person,0.4778,289.1212,1226.5031,774.8969,2364.1682
+mano_facil.jpg,0.5,SIN_DETECCIONES,,,,,
+mano_dificil.jpg,0.25,SIN_DETECCIONES,,,,,
+mano_dificil.jpg,0.5,SIN_DETECCIONES,,,,,
+vacia.jpg,0.25,SIN_DETECCIONES,,,,,
+vacia.jpg,0.5,SIN_DETECCIONES,,,,,

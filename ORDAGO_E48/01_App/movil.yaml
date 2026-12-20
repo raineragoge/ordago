@@ -1,0 +1,17 @@
+name: ordago-e48
+services:
+  ordago:
+    build: .
+    ports:
+      - "127.0.0.1:8048:8000"
+      - "${ORDAGO_IP:?Abre MOVIL.cmd}:8048:8000"
+    environment:
+      ORDAGO_IP: "${ORDAGO_IP}"
+      ORDAGO_CLAVE: "${ORDAGO_CLAVE:?Abre MOVIL.cmd}"
+    volumes:
+      - ./datos:/app/datos
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/salud')"]
+      interval: 3s
+      timeout: 5s
+      retries: 20

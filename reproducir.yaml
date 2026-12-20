@@ -1,0 +1,8 @@
+services:
+  pruebas:
+    build: ./ORDAGO_E48/01_App
+    working_dir: /proyecto
+    volumes:
+      - .:/proyecto
+    entrypoint: ["python"]
+    command: ["repetir.py", "evaluar"]

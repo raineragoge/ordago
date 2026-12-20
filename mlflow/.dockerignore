@@ -1,0 +1,4 @@
+datos_mlflow/
+.venv/
+__pycache__/
+*.zip
